@@ -1,0 +1,20 @@
+{
+  "name": "pydriller",
+  "package": "PyDriller",
+  "version": "1.0.0",
+  "title": "مكتبة pydriller — مكتبة pydriller للغة APL للغة APL",
+  "description": "مكتبة pydriller للغة APL. كلمات عربية للغة APL تلف حزمة pydriller.",
+  "entry": "pydriller_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyDriller"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydriller"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydriller"
+}
